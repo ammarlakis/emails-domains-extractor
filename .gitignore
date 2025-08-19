@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OAuth credentials/tokens
+credentials.json
+client_secret.json
+token.json
+
+# Misc
+.DS_Store
+
+# Output files
+services_*.txt
